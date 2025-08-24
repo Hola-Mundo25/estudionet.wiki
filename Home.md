@@ -9,7 +9,7 @@ Bienvenido a la wiki oficial del proyecto **EstudioNet**, una red social de tipo
 -   **[IEEE 830](https://github.com/Hola-Mundo25/estudionet/wiki/IEEE-830)** - Especificación de Requisitos de Software.
 -   **[Diagrama de Clases]** - Modelo conceptual del sistema.
 -   **[Diagrama DER](https://github.com/Hola-Mundo25/estudionet/wiki/Diagrama-DER)** - Modelo Entidad-Relación de la base de datos.
--   **[README](https://github.com/Hola-Mundo25/estudionet/wiki/%5BREADME%5D)** - Documentación principal del proyecto.
+-   **[README](https://github.com/Hola-Mundo25/estudionet/wiki/README)** - Documentación principal del proyecto.
 
 ---
 
