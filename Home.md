@@ -20,6 +20,7 @@ Bienvenido a la wiki oficial del proyecto **EstudioNet**, una red social de tipo
 - [danielmatiasv84](https://github.com/danielmatiasv84)
 - [MicaPerezMagg](https://github.com/MicaPerezMagg)
 - [fercazondev](https://github.com/fercazondev)
+- [konstantinowivo](https://github.com/konstantinowivo)  
 
 ##  Cronograma
 -   **Sprint 0:** 20/Ago/2025 - 24/Ago/2025
