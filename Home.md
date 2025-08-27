@@ -15,10 +15,10 @@ El proyecto comenzó como una red social tipo foro dedicada exclusivamente a est
 - Conectar compañeros de estudio según nivel de conocimiento
 - Organizar grupos de estudio por materia
 
--   **[IEEE 830v1]()** - Especificación de Requisitos de Software.
--   **[Diagrama de Clasesv1]** - Modelo conceptual del sistema.
--   **[Diagrama DERv1]()** - Modelo Entidad-Relación de la base de datos.
--   **[READMEv1]()** - Documentación principal del proyecto.
+-   **[IEEE 830v1](https://github.com/Hola-Mundo25/estudionet/wiki/IEEE-830v1)** - Especificación de Requisitos de Software.
+-   **[Diagrama de Clasesv1](https://github.com/Hola-Mundo25/estudionet/blob/main/docs/Diagrama%20de%20Clases/umloriginal.png)** - Modelo conceptual del sistema.
+-   **[Diagrama DERv1](https://github.com/Hola-Mundo25/estudionet/blob/main/docs/DER/original.png)** - Modelo Entidad-Relación de la base de datos.
+-   **[READMEv1](https://github.com/Hola-Mundo25/estudionet/wiki/READMEv1)** - Documentación principal del proyecto.
 
 ### Fase 2: Red Social + Marketplace 
 - Un catálogo completo de cursos de programación
@@ -27,7 +27,16 @@ El proyecto comenzó como una red social tipo foro dedicada exclusivamente a est
 - Sistema de reseñas y valoraciones
 - Manteniendo todas las funcionalidades sociales originales
 ### Documentacion definitiva del proyecto
--   **[IEEE 830]()** - Especificación de Requisitos de Software.
--   **[Diagrama de Clases]** - Modelo conceptual del sistema.
--   **[Diagrama DER]()** - Modelo Entidad-Relación de la base de datos.
--   **[README]()** - Documentación principal del proyecto.
+-   **[IEEE 830](https://github.com/Hola-Mundo25/estudionet/blob/main/docs/IEEE830.md)** - Especificación de Requisitos de Software.
+-   **[Diagrama de Clases](https://github.com/Hola-Mundo25/estudionet/blob/main/docs/Diagrama%20de%20Clases/umlv2.png)** - Modelo conceptual del sistema.
+-   **[Diagrama DER](https://github.com/Hola-Mundo25/estudionet/blob/main/docs/DER/DERv2.png)** - Modelo Entidad-Relación de la base de datos.
+-   **[README](https://github.com/Hola-Mundo25/estudionet/blob/main/README.md)** - Documentación principal del proyecto.
+
+## Integrantes
+
+- **Marcos** [Marcos-piza118](https://github.com/Marcos-piza118)  
+- **Lisandro** [Lichyyyy](https://github.com/Lichyyyy)  
+- **Daniel**  [danielmatiasv84](https://github.com/danielmatiasv84)  
+- **Fernando**  [fercazondev](https://github.com/fercazondev)  
+- **Micaela** [MicaPerezMagg](https://github.com/MicaPerezMagg)  
+- **Ivo** [konstantinowivo](https://github.com/konstantinowivo)  
