@@ -38,4 +38,7 @@ El proyecto comenzó como una red social tipo foro dedicada exclusivamente a est
 - **Lisandro** [Lichyyyy](https://github.com/Lichyyyy)    
 - **Fernando**  [fercazondev](https://github.com/fercazondev)  
 - **Micaela** [MicaPerezMagg](https://github.com/MicaPerezMagg)  
-- **Ivo** [konstantinowivo](https://github.com/konstantinowivo)  
+- **Ivo** [konstantinowivo](https://github.com/konstantinowivo) 
+ 
+###  Sprints de Hola-Mundo25
+- **[Sprint 1](https://github.com/Hola-Mundo25/estudionet/wiki/Sprint-1)**
