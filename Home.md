@@ -42,3 +42,16 @@ El proyecto comenzó como una red social tipo foro dedicada exclusivamente a est
  
 ###  Sprints de Hola-Mundo25
 - **[Sprint 1](https://github.com/Hola-Mundo25/estudionet/wiki/Sprint-1)**
+
+# Clonar repositorio
+git clone https://github.com/Hola-Mundo25/estudionet.git
+cd estudionet/backend
+
+# Instalar dependencias
+pip install -r requirements.txt
+
+# Configurar base de datos
+mysql -u root -p < ../database/script.sql
+
+# Ejecutar aplicación
+python app.py
