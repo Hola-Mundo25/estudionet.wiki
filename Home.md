@@ -33,13 +33,10 @@ El proyecto comenzó como una red social tipo foro dedicada exclusivamente a est
 -   **[README](https://github.com/Hola-Mundo25/estudionet/blob/main/README.md)** - Documentación principal del proyecto.
 
 ## Integrantes
-
-- **Marcos** [Marcos-piza118](https://github.com/Marcos-piza118)  
-- **Lisandro** [Lichyyyy](https://github.com/Lichyyyy)    
+ - **Lisandro** [Lichyyyy](https://github.com/Lichyyyy)    
 - **Fernando**  [fercazondev](https://github.com/fercazondev)  
-- **Micaela** [MicaPerezMagg](https://github.com/MicaPerezMagg)  
 - **Ivo** [konstantinowivo](https://github.com/konstantinowivo) 
- 
+-**Pilar** (https://github.com/LindaInfinita10)
 ###  Sprints de Hola-Mundo25
 - **[Sprint 1](https://github.com/Hola-Mundo25/estudionet/wiki/Sprint-1)**
 
