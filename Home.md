@@ -1,4 +1,4 @@
-# Wiki de EstudioNet
+* # Wiki de EstudioNet
 
 ## Introducción
 
@@ -33,10 +33,10 @@ El proyecto comenzó como una red social tipo foro dedicada exclusivamente a est
 -   **[README](https://github.com/Hola-Mundo25/estudionet/blob/main/README.md)** - Documentación principal del proyecto.
 
 ## Integrantes
- - **Lisandro** [Lichyyyy](https://github.com/Lichyyyy)    
-- **Fernando**  [fercazondev](https://github.com/fercazondev)  
-- **Ivo** [konstantinowivo](https://github.com/konstantinowivo) 
--**Pilar** (https://github.com/LindaInfinita10)
+*  - **Lisandro** [Lichyyyy](https://github.com/Lichyyyy)    
+* - **Fernando**  [fercazondev](https://github.com/fercazondev)  
+* - **Ivo** [konstantinowivo](https://github.com/konstantinowivo) 
+* -**Pilar** (https://github.com/LindaInfinita10)
 ###  Sprints de Hola-Mundo25
 - **[Sprint 1](https://github.com/Hola-Mundo25/estudionet/wiki/Sprint-1)**
 
