@@ -414,7 +414,20 @@ Un CURSO puede tener muchos USUARIOS inscritos
 Esto se maneja con la tabla ENROLLMENTS (inscripciones)
 que conecta usuarios con cursos
 
-  
+### Diagrama Entidad–Relación (DER)
+![DER](https://github.com/Hola-Mundo25/estudionet/blob/main/documentos/DER/DER_PRODUCT.png.jpg)
+
+
+
+### Diagrama UML de Clases
+
+El diagrama UML de clases muestra la estructura lógica del sistema, sus entidades principales, atributos y relaciones.
+Permite visualizar cómo se vinculan las clases y qué dependencias existen entre los objetos.
+![Driagrama de Clases](https://github.com/Hola-Mundo25/estudionet/blob/main/documentos/Diagrama%20de%20Clases/umlv3.png.png)
+
+
+
+
 
 ----------
 
