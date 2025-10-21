@@ -15,7 +15,7 @@ El proyecto comenzó como una red social tipo foro dedicada exclusivamente a est
 - Conectar compañeros de estudio según nivel de conocimiento
 - Organizar grupos de estudio por materia
 
--   **[IEEE 830v1](https://github.com/Hola-Mundo25/estudionet/wiki/IEEE-830v1)** - Especificación de Requisitos de Software.
+-   **[IEEE 830v2](https://github.com/Hola-Mundo25/estudionet/wiki/IEEE-830v2)** - Especificación de Requisitos de Software.
 -   **[Diagrama de Clasesv1](https://github.com/Hola-Mundo25/estudionet/blob/main/docs/Diagrama%20de%20Clases/umloriginal.png)** - Modelo conceptual del sistema.
 -   **[Diagrama DERv1](https://github.com/Hola-Mundo25/estudionet/blob/main/docs/DER/original.png)** - Modelo Entidad-Relación de la base de datos.
 -   **[READMEv1](https://github.com/Hola-Mundo25/estudionet/wiki/READMEv1)** - Documentación principal del proyecto.
