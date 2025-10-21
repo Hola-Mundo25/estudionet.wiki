@@ -39,6 +39,7 @@ El proyecto comenzó como una red social tipo foro dedicada exclusivamente a est
 * -**Pilar** (https://github.com/LindaInfinita10)
 ###  Sprints de Hola-Mundo25
 - **[Sprint 1](https://github.com/Hola-Mundo25/estudionet/wiki/Sprint-1)**
+- **[Sprint 2](https://github.com/Hola-Mundo25/estudionet/wiki/Sprint2)**
 
 # Clonar repositorio
 git clone https://github.com/Hola-Mundo25/estudionet.git
